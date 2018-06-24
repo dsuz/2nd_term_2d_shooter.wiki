@@ -60,6 +60,6 @@
 * [Unity Particle Pack](https://assetstore.unity.com/packages/essentials/asset-packs/unity-particle-pack-73777) をプロジェクトにインポートする
 * EnemyController に爆発のエフェクトを出す処理を加える[（コード）](https://github.com/dsuz/2nd_term_2d_shooter/blob/c75aa31a255a56fcc3e1fe57a84fb82f97b6d65b/Assets/EnemyController.cs)
 * EnemyFollowPlayerPrefab, EnemyStraightDownPrefab の Enemy Controller コンポーネントの Explosion Prefab に /Assets/EffectExamples/FireExplosionEffects/Prefabs/SmallExplosionEffect を追加する（オブジェクト ピッカーを使うと楽です）
-* /Assets/EffectExamples/FireExplosionEffects/Prefabs/SmallExplosionEffect の Particle Systems の設定が Looping になっているので、これをはずす。Prefab の子オブジェクトの Looping も外す
+* /Assets/EffectExamples/FireExplosionEffects/Prefabs/SmallExplosionEffect の Particle Systems の設定が Looping になっているので、これをはずす。SmallExplosionEffect プレハブの子オブジェクトの Looping も外す
 * ここまでで実行してみる -> 敵に弾が当たったら、爆発エフェクトが「一度だけ」再生されれば OK です
 * 爆発を小さくしたい場合は、SmallExplosionEffect の Transform.Scale を小さくしましょう

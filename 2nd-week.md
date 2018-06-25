@@ -26,7 +26,7 @@
 
 # 敵が動くようにする
 * 新しいスクリプトを作り、ObjectMovingController と名前を付ける
-* [ObjectMovingController](https://github.com/dsuz/2nd_term_2d_shooter/commit/c90b3fdd3b6f14c9083c79605562fc20e0a518d8) の実装を追加する
+* [ObjectMovingController](https://github.com/dsuz/2nd_term_2d_shooter/blob/c90b3fdd3b6f14c9083c79605562fc20e0a518d8/Assets/ObjectMovingController.cs) の実装を追加する
 * Enemy01 に ObjectMovingController を Add Component する
 * ここまでで実行してみる -> そのまま実行したら、敵がまっすぐ下に降りて行ってある程度経ったら消えることを確認できれば OK です。Enemy01 の Object Moving Controller の Move Type や Speed を変えて実行し、動きが変わることも確認してみましょう。
 

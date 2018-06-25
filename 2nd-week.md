@@ -53,7 +53,7 @@
 
 # 音の演出を加える
 * BulletPrefab に Audio Source コンポーネントを追加し、AudioClip に /Assets/8BitSounds/Explosion1 を設定し、Play On Awake のチェックを外す
-* BulletController に、敵に当たったら AudioClip を鳴らす処理を加える[（コード）](https://github.com/dsuz/2nd_term_2d_shooter/commit/b6136eba89aa58cd1153d82d33ad7a6083e3e8df)
+* BulletController に、敵に当たったら AudioClip を鳴らす処理を加える[（コード）](https://github.com/dsuz/2nd_term_2d_shooter/blob/b6136eba89aa58cd1153d82d33ad7a6083e3e8df/Assets/BulletController.cs)
 * ここまでで実行してみる -> 敵に弾が当たったら爆発音が鳴れば OK です
 
 # パーティクルの演出を加える

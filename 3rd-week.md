@@ -26,7 +26,7 @@
 - SmallExplosionEffect プレハブに ParticleObjectSweeper コンポーネントを追加する
 - ここまでで実行してみる -> 敵を撃墜し、SmallExplosionEffect（のクローン）が消えたら OK です
 
-# チャージショット
+# チャージショットを作る
 - PlayerController を修正する [（コード）](https://github.com/dsuz/2nd_term_2d_shooter/blob/6739279c93cd13aeaa0e7b14b09b8f4e1a73d5e7/Assets/PlayerController.cs)
 - ここまでで実行してみる -> ショットボタンを長押しして離したら弾が大きくなれば OK です
 
@@ -44,7 +44,7 @@
 - [Unity で様々なゲージUIを実装する方法](http://www.izayoi.co.jp/blog/20170629-unity-gauge-ui.php)
 - その他、slider unity ゲージ などのキーワードで検索するとたくさんページがヒットします
 
-# レーザー
+# レーザーを作る
 - Create Empty を選んで空の GameObject を作り、名前を Laser に変える
 - Laser オブジェクトに Line Renderer コンポーネントを追加し、以下の設定をする
     -  Material に Default-Line を設定する

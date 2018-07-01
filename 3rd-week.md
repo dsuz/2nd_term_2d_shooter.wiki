@@ -1,3 +1,9 @@
+# 本日のテーマ
+- 前回の続き
+- 弾の種類を増やしてみる
+    1. チャージショット
+    1. レーザー
+
 # プレイヤーがいなくなった時の処理
 - 以下の３つのスクリプトを修正し、プレイヤーがいなくなった時に NullReferenceException が出ないようにする
 	- EnemyGenerationController [（コード）](https://github.com/dsuz/2nd_term_2d_shooter/blob/cd678ad71f4920346699c50651db449a8143deb8/Assets/EnemyGenerationController.cs)

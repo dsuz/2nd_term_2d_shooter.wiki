@@ -22,7 +22,7 @@
 - ここまでで実行してみる -> プレイヤーがやられた時に爆発して GAME OVER と表示されれば OK です
 
 # 爆発の Particle が消えるようにする
-‐ SmallExplosionEffect プレハブの Stop Action の設定を Destroy に変更する
+- SmallExplosionEffect プレハブの Stop Action の設定を Destroy に変更する
 - ここまでで実行してみる -> 敵を撃墜し、SmallExplosionEffect（のクローン）が消えたら OK です
 
 # チャージショットを作る

@@ -22,8 +22,7 @@
 - ここまでで実行してみる -> プレイヤーがやられた時に爆発して GAME OVER と表示されれば OK です
 
 # 爆発の Particle が消えるようにする
-- ParticleObjectSweeper を新規に作る [（コード）](https://github.com/dsuz/2nd_term_2d_shooter/blob/1c0114481fc53961502d9ad2dd1be03a746b02f9/Assets/ParticleObjectSweeper.cs)
-- SmallExplosionEffect プレハブに ParticleObjectSweeper コンポーネントを追加する
+‐ SmallExplosionEffect プレハブの Stop Action の設定を Destroy に変更する
 - ここまでで実行してみる -> 敵を撃墜し、SmallExplosionEffect（のクローン）が消えたら OK です
 
 # チャージショットを作る

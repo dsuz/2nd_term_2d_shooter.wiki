@@ -32,9 +32,9 @@
 # ボスを登場させる
 - シーン内のボスを画面上部の見えない所に移動させる
 - ボスの最終移動地点に空の GameObject を作り、名前を GameObject -> BossAnchor に変える
-- Boss の Boss Anchor に BossAnchor をアサインする
 - [iTween](https://assetstore.unity.com/packages/tools/animation/itween-84) をインポートする
 - BossController に実装を追加する[（コード）](https://github.com/dsuz/2nd_term_2d_shooter/blob/143d93be108a712e9275a1fd00c8ce2963e3cf19/Assets/BossController.cs)
+- Boss の Boss Anchor に BossAnchor をアサインする
 - ここまでで実行してみる -> 実行したらボスが画面外から出現し、BossAnchor で止まれば OK です
 
 # ボスに弾を吐かせる
